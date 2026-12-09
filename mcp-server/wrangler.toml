@@ -1,0 +1,6 @@
+name = "ncubus-mcp"
+main = "src/index.ts"
+compatibility_date = "2025-09-01"
+
+# 機密用 `npx wrangler secret put` 設定，不要寫在這裡：
+#   TDX_CLIENT_ID、TDX_CLIENT_SECRET、ACCESS_TOKEN
