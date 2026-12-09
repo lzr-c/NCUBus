@@ -1,0 +1,13 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.DS_Store
+
+# 機密：TDX Client ID / Secret，見 TDXSecrets.swift.example
+NCUBus/Networking/TDX/TDXSecrets.swift
+
+# 手動整理資料用的原始 API 匯出檔（放在 repo 根目錄，不是 App bundle 的一部分，
+# 只是建立 MetroStaticScheduleData.swift/BusRoute.swift 等靜態資料時的參考檔）
+/*.json
+/*.xml
